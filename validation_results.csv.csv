@@ -1,0 +1,8 @@
+﻿Test_ID,Test_scenario,Reset,Enable, Input_A, Input_B,Expected_Output,Observed_Output,Status,Evidence
+TC01,Normal operation,0,1,1,1,1,1,Pass,Task01_Waveform_Evidence.png
+TC02,Reset activated,1,1,1,1,0,0,Pass,Task01_Waveform_Evidence.png
+TC03,Enable disabled,0,0,1,1,0,0,Pass,Task01_Waveform_Evidence.png
+TC04,Input A disabled,0,1,0,1,0,0,Pass,Task01_Waveform_Evidence.png
+TC05,Input B disabled,0,1,1,0,0,0,Pass,Task01_Waveform_Evidence.png
+TC06,Missing unknown input,0,1,x,1,x,x,Pass,Task01_Extended_Waveform_Evidence.png
+TC07,high impedance input,0,1,1,z,x,x,Pass,Task01_Extended_Waveform_Evidence.png
